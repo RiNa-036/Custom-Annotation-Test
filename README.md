@@ -373,9 +373,8 @@ javac *.java
 java Main
 ```
 
-📦 [Click here to download the full project (.zip)](#)
 
----
+
 
 ## 🧪 Sample Output
 
@@ -394,11 +393,7 @@ VIOLATION: semester - Value out of range (actual: 15)
 [Router] /unknown -> 404 Not Found: /unknown
 ```
 
----
 
-## 🖼️ Screenshot
-
-![CampusBoot output](screenshot.png)
 
 ---
 
