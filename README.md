@@ -2,7 +2,7 @@
 
 CampusBoot shows that `@Component`, `@Value`, and `@GetMapping` aren't magic — they're just annotations that a framework reads at runtime using `java.lang.reflect`. This project implements four custom annotations and a small engine (an IoC container, a value injector, a validator, and a router) that together mimic what Spring Boot does under the hood.
 
-**Author:** Rina Akter  **Student ID:** IT-24036  **Language:** Java 11+ (no external libraries)
+**Author:** Rina Akter   **Student ID:** IT-24036     **Language:** Java 11+ (no external libraries)
 
 
 
